@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Türkçe en 60 días</title>
+<meta name="description" content="Curso de turco básico para hispanohablantes en 8 semanas, pensado para viajar a Turquía: lecciones con audio, tarjetas con repetición espaciada, juegos, escenas y frasero.">
+<meta name="theme-color" content="#173a86" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#0f2459" media="(prefers-color-scheme: dark)">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" href="icons/icon.svg" type="image/svg+xml">
+<link rel="icon" href="icons/icon-192.png" sizes="192x192" type="image/png">
+<link rel="apple-touch-icon" href="icons/apple-touch-icon.png">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Türkçe">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Lexend:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<header class="top"><div class="wrap">
+ <a class="brand" href="#inicio"><svg viewBox="0 0 32 32" aria-hidden="true"><circle cx="13" cy="16" r="10" fill="#fff"/><circle cx="16" cy="16" r="8" fill="#173a86"/><path d="M24 11l1.3 3.6 3.8.1-3 2.3 1.1 3.7-3.2-2.2-3.2 2.2 1.1-3.7-3-2.3 3.8-.1z" fill="#fff"/></svg>Türkçe<span class="b2"> en 60 días</span></a>
+ <div class="chips"><span class="chip sy" id="cSync" hidden></span><span class="chip" id="cStreak" title="Racha de días">0 días</span><span class="chip" id="cXp" title="Experiencia">0 XP</span><span class="chip lv" id="cLv"></span></div>
+ <nav class="tabs" id="nav">
+  <a href="#inicio" data-v="inicio">Inicio</a><a href="#curso" data-v="curso">Curso</a><a href="#repaso" data-v="repaso">Repasar<span class="badge" id="due" hidden></span></a>
+  <a href="#juegos" data-v="juegos">Juegos</a><a href="#frases" data-v="frases">Frasero</a><a href="#alfabeto" data-v="alfabeto">Pronunciación</a><a href="#ajustes" data-v="ajustes">Ajustes</a>
+ </nav>
+</div></header>
+<main><div class="wrap" id="app"><p>Cargando el curso…</p></div></main>
+<div id="toast" role="status" aria-live="polite"></div>
+<div id="show" role="dialog" aria-modal="true"><div class="tr" id="showTr"></div><div class="es" id="showEs"></div><div class="row"><button class="spk lg" data-act="showSpeak" aria-label="Escuchar"></button><button class="ghost" data-act="showClose">Cerrar</button></div></div>
+<noscript><p style="padding:16px">La app necesita JavaScript activado.</p></noscript>
+<script src="firebase-config.js"></script>
+<script src="data.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
